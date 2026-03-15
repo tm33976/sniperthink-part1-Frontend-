@@ -61,7 +61,7 @@ export default function InterestModal({ step, onClose }) {
               <input
                 type="text"
                 name="name"
-                placeholder="Alex Mercer"
+                placeholder="Tushar Mishra"
                 value={form.name}
                 onChange={handleChange}
                 disabled={status === 'loading'}
